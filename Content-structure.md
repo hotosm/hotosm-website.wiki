@@ -22,17 +22,25 @@
 ## Proposed structure
 
 * About (http://www.dev.hotosm.org/about)
-  * The organization   
-    * HOT Capacities   
-    * HOT Kits   
-    * Finances   
-    * Incorporation   
-  * Voting members (New overview: http://www.dev.hotosm.org/voting-members)
-  * Board (New overview: http://www.dev.hotosm.org/board)
-* Updates
-* Projects   
-* Get Involved   
-  * Activations (Missing text: http://www.dev.hotosm.org/activations)
-  * Working groups (New overview: http://www.dev.hotosm.org/working-groups)
-  * Jobs    (New functionality/overview: http://www.dev.hotosm.org/jobs)
+     * The Organization   
+       * HOT Capacities (what does "capacities: mean?)
+       * HOT History
+       * Finances   
+       * Incorporation
+     * Board (New overview: http://www.dev.hotosm.org/board)
+     * Voting members (New overview: http://www.dev.hotosm.org/voting-members)
+* Projects
+     * Emergency Mapping
+     * Community Projects
+     * HOT Kits (what are "kits"?)
+     * HOT infrastructure and Software
+* Press (with Press Contacts)
+     * Press Releases
+     * Updates
+     * HOT in the News
+* Get Involved
+     * Activations (Missing text: http://www.dev.hotosm.org/activations)
+     * Working groups (New overview: http://www.dev.hotosm.org/working-groups)
+     * Jobs (New functionality/overview: http://www.dev.hotosm.org/jobs)
 * Donate
+* Contact
