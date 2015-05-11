@@ -1,24 +1,3 @@
-## Current structure
-
-* About
-  * About
-  * Hot Capacities
-  * Hot Kits
-* Updates
-* Projects
-* Get involved
-  * Activation Curriculum Specialist (Job)
-  * Export Tool Developer (Job)
-  * Interim Communication Specialist - Jakarta (Job)
-  * Missing Maps Field Roster (Job)
-  * OpenAerialMap Catalog Tech Challenge (Job)
-* Leadership
-  * Board
-  * Finances
-  * Membership
-  * Incorporation
-* Donate
-
 ## Proposed structure
 
 * About (http://www.dev.hotosm.org/about)
