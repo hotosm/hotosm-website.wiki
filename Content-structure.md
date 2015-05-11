@@ -21,6 +21,6 @@
 * Emergency Mapping (Activations)
 * Field Deployment
 * Community Projects
-* Technological (Software, etc...)
+* Technological Development (Software, etc...)
 
 ? HOT Kits (what are "kits"?)
