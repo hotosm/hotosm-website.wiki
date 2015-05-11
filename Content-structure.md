@@ -2,9 +2,9 @@
 
 * About (http://www.dev.hotosm.org/about)
      * The Organization   
-       * HOT Capacities (what does "capacities: mean?)
-       * HOT History
-       * Finances   
+       * HOT Capacities
+       * HOT Kits
+       * Finances
        * Incorporation
      * Board (New overview: http://www.dev.hotosm.org/board)
      * Voting members (New overview: http://www.dev.hotosm.org/voting-members)
