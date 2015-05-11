@@ -30,12 +30,16 @@
      * Board (New overview: http://www.dev.hotosm.org/board)
      * Voting members (New overview: http://www.dev.hotosm.org/voting-members)
 * Projects
-     * Emergency Mapping
-     * Community Projects
-     * HOT Kits (what are "kits"?)
-     * HOT infrastructure and Software
 * Get Involved
      * Activations (Missing text: http://www.dev.hotosm.org/activations)
      * Working groups (New overview: http://www.dev.hotosm.org/working-groups)
      * Jobs (New functionality/overview: http://www.dev.hotosm.org/jobs)
 * Donate
+
+
+### Proposed categories for projects
+
+* Emergency Mapping
+* Community Projects
+* HOT Kits (what are "kits"?)
+* HOT infrastructure and Software
