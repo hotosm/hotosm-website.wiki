@@ -34,13 +34,8 @@
      * Community Projects
      * HOT Kits (what are "kits"?)
      * HOT infrastructure and Software
-* Press (with Press Contacts)
-     * Press Releases
-     * Updates
-     * HOT in the News
 * Get Involved
      * Activations (Missing text: http://www.dev.hotosm.org/activations)
      * Working groups (New overview: http://www.dev.hotosm.org/working-groups)
      * Jobs (New functionality/overview: http://www.dev.hotosm.org/jobs)
 * Donate
-* Contact
