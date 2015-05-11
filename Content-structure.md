@@ -22,5 +22,3 @@
 * Field Deployment
 * Community Projects
 * Technological Development (Software, etc...)
-
-? HOT Kits (what are "kits"?)
