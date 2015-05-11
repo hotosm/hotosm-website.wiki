@@ -18,7 +18,9 @@
 
 ### Proposed categories for projects
 
-* Emergency Mapping
+* Emergency Mapping (Activations)
+* Field Deployment
 * Community Projects
-* HOT Kits (what are "kits"?)
-* HOT infrastructure and Software
+* Technological (Software, etc...)
+
+? HOT Kits (what are "kits"?)
