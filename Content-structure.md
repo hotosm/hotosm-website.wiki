@@ -18,7 +18,7 @@
 
 ### Proposed categories for projects
 
+* Community Projects
 * Emergency Mapping (Activations)
 * Field Deployment
-* Community Projects
 * Technological Development (Software, etc...)
