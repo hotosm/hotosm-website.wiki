@@ -10,15 +10,11 @@
      * Voting members
      * Staff & contractors
 * Projects
+     * Disaster Mapping
+     * Community Development
+     * Technical Projects
 * Get Involved
      * Disaster mapping
      * Working groups
      * Jobs 
 * Donate
-
-
-### Categories for projects
-
-* Disaster Mapping
-* Community Development
-* Technical Projects
