@@ -17,7 +17,7 @@
 * Donate
 
 
-### Proposed categories for projects
+### Categories for projects
 
 * Disaster Mapping
 * Community Development
