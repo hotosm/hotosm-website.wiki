@@ -10,8 +10,7 @@
      * Voting Members
      * Leadership
        * Staff
-       * Contractors
-       * Interns
+       * Contractors & Interns
        * Volunteer Leads
 * Projects
      * Disaster Mapping
