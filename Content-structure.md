@@ -6,9 +6,13 @@
        * HOT Kits
        * Finances
        * Incorporation
-     * Board
-     * Voting members
-     * Staff & contractors
+     * Board of Directors
+     * Voting Members
+     * Leadership
+       * Staff
+       * Contractors
+       * Interns
+       * Volunteer Leads
 * Projects
      * Disaster Mapping
      * Community Development
