@@ -8,7 +8,7 @@
        * Incorporation
      * Board of Directors
      * Voting Members
-     * Leadership
+     * Team
        * Staff
        * Contractors & Interns
        * Volunteer Leads
