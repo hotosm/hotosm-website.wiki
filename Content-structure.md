@@ -1,8 +1,8 @@
 ## Current structure
 
 * About
-     * Board
      * Voting Members
+     * Board
      * Team
        * Staff
        * Contractors & Interns
