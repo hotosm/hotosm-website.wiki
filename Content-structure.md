@@ -3,7 +3,7 @@
 * About
      * Voting Members
      * Board
-     * Team
+     * Team *(not available, yet)*
        * Staff
        * Contractors & Interns
        * Volunteer Leads
