@@ -1,7 +1,7 @@
 ## Current structure
 * Home
      - Featured project
-     - Recent updates
+     - Recent updates (blogs)
 * About
      - Collaborative Maps for Humanitarian Aid
      - Partnerships
