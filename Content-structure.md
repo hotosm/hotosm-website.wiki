@@ -9,7 +9,7 @@
      - Community Development
      * **Voting Members**
      * **Board**
-     * Team *(not available, yet)*
+     * **Team** *(not available, yet)*
        * Staff
        * Contractors & Interns
        * Volunteer Leads
