@@ -7,7 +7,8 @@
        * Staff
        * Contractors & Interns
        * Volunteer Leads
-     * The Organization   
+     * The Organization
+       * HOT Capacities
        * Finances
        * Incorporation
 * Projects
