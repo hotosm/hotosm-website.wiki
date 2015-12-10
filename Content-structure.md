@@ -36,5 +36,13 @@
      - Jobs
      * **Disaster mapping**
      * **Working groups**
+       - Activation
+       - Communications
+       - Community
+       - Fundraising
+       - Governance
+       - Security
+       - Technical
+       - Training
      * **Jobs** 
 * Donate
