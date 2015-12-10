@@ -1,10 +1,10 @@
 ## Current structure
 
 * About
-     - Collaborative Maps for Humanitarian Aid
-     - Partnerships
-     - Technical Projects
-     - Community Development
+       - Collaborative Maps for Humanitarian Aid
+       - Partnerships
+       - Technical Projects
+       - Community Development
      * Voting Members
      * Board
      * Team *(not available, yet)*
