@@ -18,15 +18,15 @@
 * Updates
 * Projects
      - Ongoing Projects
-     * Disaster Mapping
+     * **Disaster Mapping**
        - Ongoing
        - Complete
-     * Community Development
+     * **Community Development**
        - Ongoing
        - Complete
-     * Technical Projects
+     * **Technical Projects**
        - Ongoing
-     * Partnerships
+     * **Partnerships**
        - Ongoing
        - Complete
 * Get Involved
@@ -34,7 +34,7 @@
      - Disaster mapping
      - Working groups
      - Jobs
-     * Disaster mapping
-     * Working groups
-     * Jobs 
+     * **Disaster mapping**
+     * **Working groups**
+     * **Jobs** 
 * Donate
