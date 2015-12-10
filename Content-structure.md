@@ -22,8 +22,9 @@
        * Finances
        * Incorporation
 * Updates
+     - Blogs
 * Projects
-     - Ongoing Projects
+     - Ongoing Projects (disaster mapping, community development, technical projects, partnerships)
      * **Disaster Mapping**
        - Ongoing
        - Complete
@@ -41,6 +42,9 @@
      - Working groups
      - Jobs
      * **Disaster mapping**
+       - New to OSM
+       - New to HOT
+       - Ongoing initiatives (mapping projects)
      * **Working groups**
        - Activation
        - Communications
