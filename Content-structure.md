@@ -15,6 +15,10 @@
        * Volunteer Leads
      * **The Organization**
        * HOT Capacities
+         * Open Data for Humanitarian and Development Use
+         * Crisis Response
+         * Preventative Data Collection
+         * Capacity Building and Community Strengthening
        * Finances
        * Incorporation
 * Updates
