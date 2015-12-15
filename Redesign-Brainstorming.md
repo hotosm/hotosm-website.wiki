@@ -5,6 +5,7 @@
 * 
 
 ## Target groups
+* New to HOT
 * Donors
 * Volunteers
  * Remote Mappers
