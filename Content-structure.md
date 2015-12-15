@@ -19,6 +19,7 @@
          * Crisis Response
          * Preventative Data Collection
          * Capacity Building and Community Strengthening
+       * By-laws
        * Finances
        * Incorporation
 * Updates
