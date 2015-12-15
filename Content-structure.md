@@ -1,8 +1,8 @@
 ## Current structure
-* Home
+* **Home**
      - Featured project
      - Recent updates (blogs)
-* About
+* **About**
      - Collaborative Maps for Humanitarian Aid
      - Partnerships
      - Technical Projects
@@ -22,9 +22,9 @@
        * By-laws
        * Finances
        * Incorporation
-* Updates
+* **Updates**
      - Blogs
-* Projects
+* **Projects**
      - Ongoing Projects (disaster mapping, community development, technical projects, partnerships)
      * **Disaster Mapping**
        - Ongoing
@@ -37,7 +37,7 @@
      * **Partnerships**
        - Ongoing
        - Complete
-* Get Involved
+* **Get Involved**
      - Mailing list
      - Disaster mapping
      - Working groups
@@ -56,5 +56,5 @@
        - Technical
        - Training
      * **Jobs** 
-* Donate
+* **Donate**
      - #mapthedifference campaign
