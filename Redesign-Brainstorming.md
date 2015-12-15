@@ -5,8 +5,10 @@
 * 
 
 ## Target groups
-* donors
-* volunteers
-* news/media
-* others
-* ourselves (HOT)
+* Donors
+* Volunteers
+ * mappers
+ * HOT engaged
+* News/media
+* Ourselves (HOT)
+* Others
