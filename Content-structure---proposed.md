@@ -1,5 +1,5 @@
 ## Proposed structure
-* Home
+* **Home**
      - Featured project(s), 1-3
      - HOT mission/description sentence
      - Ways to get immediately involved
@@ -10,7 +10,7 @@
        * Donate
      - Recent updates (blogs)
      - Twitter feed
-* About
+* **About**
      - Collaborative Maps for Humanitarian Aid
      - Partnerships
      - Technical Projects
@@ -29,9 +29,9 @@
          * Volunteer Leads
        * Finances
        * Incorporation
-* Updates
+* **Updates**
      - Blogs
-* Projects
+* **Projects**
      - Ongoing Projects (disaster mapping, community development, technical projects, partnerships)
      * **Disaster Mapping**
        - Ongoing
@@ -44,7 +44,7 @@
      * **Partnerships**
        - Ongoing
        - Complete
-* Get Involved
+* **Get Involved**
      - Mailing list
      - Disaster mapping
      - Working groups
@@ -63,6 +63,6 @@
        - Technical
        - Training
      * **Jobs** 
-* Donate
+* **Donate**
      - #mapthedifference campaign
      - reasons to donate/where the funds go
