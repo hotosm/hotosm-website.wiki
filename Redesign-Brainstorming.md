@@ -11,4 +11,7 @@
  * HOT engaged
 * News/media
 * Ourselves (HOT)
+ * Voting members
+ * Staff
+ * HOT community
 * Others
