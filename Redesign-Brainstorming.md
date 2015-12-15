@@ -8,7 +8,7 @@
 * Donors
 * Volunteers
  * Remote Mappers
- * Field Mappers
+ * Field Community Mappers
  * HOT engaged
 * News/media
 * Ourselves (HOT)
