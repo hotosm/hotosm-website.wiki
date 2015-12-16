@@ -30,14 +30,14 @@
     * Images
     * Logo
 
-HOT
+* HOT
     * People/group lists
     * Working group info
     * Board decision updates
     * Future of HOT
     * Recognition of contributions
 
-Partners/organizations
+* Partners/organizations
     * Examples of past work
     * Current projects
     * Current partnerships
