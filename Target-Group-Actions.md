@@ -51,6 +51,6 @@
     * HOT abilities/functions
         * How can we partner with HOT?
         * How can HOT help us?
-        * How can we work with HOT?
+        * How can we work with/help HOT?
     * Contact info
     * Testimonials/stories from other partners/orgs
