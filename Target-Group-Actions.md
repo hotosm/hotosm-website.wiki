@@ -32,6 +32,7 @@
     * Logo
 
 * HOT
+    * Knowing what other people are doing
     * People/group lists
     * Working group info
         * List of groups
