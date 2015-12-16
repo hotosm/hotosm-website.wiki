@@ -36,6 +36,7 @@
     * Working group info
         * List of groups
         * Group descriptions
+        * List of members/participants
         * How to become involved
         * Someone to contact?
     * Board decision updates
