@@ -19,11 +19,12 @@
     * Specific mapping guidelines for different types of projects
     * Current updates (twitter, facebook - faster than blog posts)
     * Suggest/start a project
+    * Volunteer stories/testimonials
 
 * News/media
     * Current HOT projects
     * Completed HOT projects
-    * HOT stories - people impact of HOT
+    * HOT stories - people impact of HOT (testimonials?)
     * Stats on impact, reach, involvement
     * Basic intro to HOT
     * Contact info
@@ -46,3 +47,4 @@
         * How can HOT help us?
         * How can we work with HOT?
     * Contact info
+    * Testimonials/stories from other partners/orgs
