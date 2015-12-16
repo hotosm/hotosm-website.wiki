@@ -34,6 +34,10 @@
 * HOT
     * People/group lists
     * Working group info
+        * List of groups
+        * Group descriptions
+        * How to become involved
+        * Someone to contact?
     * Board decision updates
     * Future of HOT
     * Recognition of contributions
