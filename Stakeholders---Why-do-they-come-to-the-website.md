@@ -21,6 +21,7 @@ Media
 * ... contacting someone at HOT for an interview.
 * ... case studies and success stories.
 * ... videos, pictures, graphics or logos to use.
+* ... reading or getting press releases.
 
 Voting Members
 
