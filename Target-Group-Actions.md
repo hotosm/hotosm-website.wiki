@@ -20,16 +20,21 @@
     * Current updates (twitter, facebook - faster than blog posts)
     * Suggest/start a project
     * Volunteer stories/testimonials
+    * About paid field work opportunities
 
 * News/media
     * Current HOT projects
     * Completed HOT projects
-    * HOT stories - people impact of HOT (testimonials?)
+    * HOT stories - people impact of HOT (testimonials, case studies, success stories)
     * Stats on impact, reach, involvement
     * Basic intro to HOT
-    * Contact info
+    * Contact info (for interview)
+    * Leadership of HOT
     * Images
+    * Video
+    * Graphics (infographics?)
     * Logo
+    * Press releases
 
 * HOT
     * Knowing what other people are doing
@@ -54,3 +59,14 @@
         * How can we work with/help HOT?
     * Contact info
     * Testimonials/stories from other partners/orgs
+
+* Donors
+    * (could be new to HOT, volunteers, or partners/organizations)
+    * How to donate money
+    * Where does HOT use the money?
+    * Breakdown of HOT finances
+    * Impact of donations (story format - $x does y for z)
+    * Basic intro to HOT
+    * Other ways to contribute to HOT
+        * mapping
+        * spreading the word
