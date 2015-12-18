@@ -11,6 +11,7 @@
      - Recent updates (blogs)
      - Twitter feed
 * **About**
+     - General overview of HOT, 2-4 sentences
      - Collaborative Maps for Humanitarian Aid
      - Partnerships
      - Technical Projects
@@ -66,3 +67,6 @@
 * **Donate**
      - #mapthedifference campaign
      - reasons to donate/where the funds go
+
+[In general, I (Moriah) think the website would benefit from more obvious calls to action to direct users through the site.
+https://en.wikipedia.org/wiki/Call_to_action_(marketing)]
