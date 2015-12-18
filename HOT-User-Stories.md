@@ -1,7 +1,7 @@
 ##HOT User Stories##
 
-Basic intro - Never encountered HOT before (maybe found a tweet about it) 
-Active/current projects - Journalist (wants to write an article) 
+Basic intro - Never encountered HOT before (maybe found a tweet about it)  
+Active/current projects - Journalist (wants to write an article)  
 Start mapping - New volunteer (a tecnical person, not familiar with mapping before, that got the information about help is needed to map on X project)
 
 As a first-time HOT site visitor, I want to quickly learn more about HOT so that I can decide if I would like to get involved.
