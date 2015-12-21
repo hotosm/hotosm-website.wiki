@@ -6,6 +6,12 @@ Start mapping - New volunteer (a tecnical person, not familiar with mapping befo
 
 As a first-time HOT site visitor, I want to quickly learn more about HOT so that I can decide if I would like to get involved.
 
+After seeing a #hotosm tweet retweeted by a friend, I clicked the link for HOTOSM and landed on the HOT homepage.
+I don’t know anything about the Humanitarian OpenStreetMap Team, so I scan the homepage looking for something to grab my attention and explain who they are and what they do.
+I skim a large one-sentence description and am interested by the idea of contributing to a map as a way of helping people.
+I want to help, so I start looking for an easy way to get involved.
+I click the large “Learn to Map” button/link because it sounds like an easy way to get started without leaving my computer.
+
 * Brief description of HOT written in layman’s terms
 * Immediately obvious location (home, about)
 * Description includes positive outcomes from HOT work
