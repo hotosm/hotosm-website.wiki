@@ -4,7 +4,7 @@ Basic intro - Never encountered HOT before (maybe found a tweet about it)
 Active/current projects - Journalist (wants to write an article)  
 Start mapping - New volunteer (a tecnical person, not familiar with mapping before, that got the information about help is needed to map on X project)
 
-As a first-time HOT site visitor, I want to quickly learn more about HOT so that I can decide if I would like to get involved.
+**As a first-time HOT site visitor, I want to quickly learn more about HOT so that I can decide if I would like to get involved.**
 
 After seeing a #hotosm tweet retweeted by a friend, I clicked the link for HOTOSM and landed on the HOT homepage.  
 I don’t know anything about the Humanitarian OpenStreetMap Team, so I scan the homepage looking for something to grab my attention and explain who they are and what they do.  
@@ -20,7 +20,7 @@ I click the large “Learn to Map” button/link because it sounds like an easy 
 * HOT home page > skim page > click "About" navigation item > [what do we want people to encounter first here? current structure of descriptions with links? 3-4 sentence descriptive paragraph? infographic of HOT impact or activities? video of testimonial or video of HOT overview?]
 
 
-As a journalist, I want to read about current HOT projects so that I can write an informed article.
+**As a journalist, I want to read about current HOT projects so that I can write an informed article.**
 
 After googling “Humanitarian OpenStreetMap projects”, I click on the link for “Ongoing Projects.”
 I already have a general understanding of HOT, but I skim the overview description for ongoing projects to confirm my understanding.  
@@ -37,7 +37,7 @@ I would like to include images and/or graphics with my article, so I look for a 
 * Each project has contact listed for more info
 * HOT home page > "Projects" navigation link > read an overview of HOT projects > click specific project > 
 
-As a new volunteer/first-time mapper, I want mapping tutorials so that I can begin contributing to a mapping project.
+**As a new volunteer/first-time mapper, I want mapping tutorials so that I can begin contributing to a mapping project.**
 
 I start on the HOT homepage and skim for something related to mapping.  
 I see a link that says “Learn to Map”, which is what I’d like to do, so I click the link.  
