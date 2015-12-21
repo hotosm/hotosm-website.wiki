@@ -39,6 +39,10 @@ I would like to include images and/or graphics with my article, so I look for a 
 
 As a new volunteer/first-time mapper, I want mapping tutorials so that I can begin contributing to a mapping project.
 
+I start on the HOT homepage and skim for something related to mapping.  
+I see a link that says “Learn to Map”, which is what I’d like to do, so I click the link.  
+[where does the link go? an internal page? directly to learnosm.org? would a shift to a new website be too jarring and disorienting?]  
+
 * Obvious links to learning to map (LearnOSM,  HOT Training http://courses.hotosm.org/ ?)
 * Link on home, present in top level navigation?
 * Next step visible from end of tutorial (tasking manager? "Start mapping")
