@@ -22,6 +22,13 @@ I click the large “Learn to Map” button/link because it sounds like an easy 
 
 As a journalist, I want to read about current HOT projects so that I can write an informed article.
 
+After googling “Humanitarian OpenStreetMap projects”, I click on the link for “Ongoing Projects.”
+I already have a general understanding of HOT, but I skim the overview description for ongoing projects to confirm my understanding.  
+I click on the link to the first project, assuming that it is the most recent project. I would like to write about a project that is active and still interesting to a wide audience (high recognition of disaster or other emergency).  
+I read through the project description to familiarize myself with the project, checking for basic information like location, project goals, and project start date.  
+I would like more information about the project, and possibly an on-the-ground perspective, so I look for contact information.  
+I would like to include images and/or graphics with my article, so I look for a place to download high-quality images to supplement my article.  
+
 * Location on site for current projects
 * General overview description of HOT projects
 * Each project has description
