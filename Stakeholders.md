@@ -1,6 +1,6 @@
 Why do they come to the website:
 
-Curious
+### Curious
 * ... what you do.
       * basic introduction to HOT
       * current and ongoing HOT projects
@@ -12,7 +12,7 @@ Curious
 * ... where is HOT based (legally), located (offices) and active (projects)
 * ... partners/organizations
 
-Volunteers
+### Volunteers
 * ... how to map.
       * Lean/tutorials
       * Ask for help
@@ -25,10 +25,9 @@ Volunteers
       * Working groups
       * Membership
       * Local communities (?)
-
 * ... paid field work.
 
-Media
+### Media
 * ... reading or getting press releases.
 * ... what you do.
       * basic introduction to HOT
@@ -41,7 +40,7 @@ Media
 * ... the structure (leadership, members, staff, volunteers) of the organization.
 * ... videos, pictures, graphics or logos to use.
 
-Voting Members
+### Voting Members
 * ... Knowing about HOT activities (projects, iniciatives)
 * ... the structure (leadership, members, staff, volunteers) of the organization.
 * ... the structure (leadership, members, staff, volunteers) of the organization.
@@ -51,13 +50,13 @@ Voting Members
       * Local communities (?)
 * ... recognition of contributions
 
-(Possible) donors
+### (Possible) donors
 * ... why should I dondate.
 * ... what are donations used for.
 * ... how to donate money.
 * ... your finances.
 
-(Possible) partners
+### (Possible) partners
 * ... how to get map data for my project.
 * ... how my organization can work with HOT.
 * ... how HOT can help my organization create map data.
