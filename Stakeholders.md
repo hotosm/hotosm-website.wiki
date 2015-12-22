@@ -38,7 +38,7 @@ Why do they come to the website:
 * ... where is HOT based (legally), located (offices) and active (projects)
 * ... contacting someone at HOT for an interview (leadership, local members, project leads).
 * ... the structure (leadership, members, staff, volunteers) of the organization.
-* ... videos, pictures, graphics or logos to use.
+* ... videos, pictures, graphics, logos and basic texts I can use.
 
 ### Voting Members
 * ... Knowing about HOT activities (projects, iniciatives)
