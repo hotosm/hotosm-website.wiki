@@ -12,13 +12,6 @@ I skim a large one-sentence description and am interested by the idea of contrib
 I want to help, so I start looking for an easy way to get involved.  
 I click the large “Learn to Map” button/link because it sounds like an easy way to get started without leaving my computer.
 
-* Brief description of HOT written in layman’s terms
-* Immediately obvious location (home, about)
-* Description includes positive outcomes from HOT work
-* Description followed by simple next step, example: link with text “Learn to map”
-* HOT home page > read 1-2 sentence description > click "Learn to Map"
-* HOT home page > skim page > click "About" navigation item > [what do we want people to encounter first here? current structure of descriptions with links? 3-4 sentence descriptive paragraph? infographic of HOT impact or activities? video of testimonial or video of HOT overview?]
-
 
 **As a journalist, I want to read about current HOT projects so that I can write an informed article.**
 
@@ -29,6 +22,24 @@ I read through the project description to familiarize myself with the project, c
 I would like more information about the project, and possibly an on-the-ground perspective, so I look for contact information.  
 I would like to include images and/or graphics with my article, so I look for a place to download high-quality images to supplement my article.  
 
+**As a new volunteer/first-time mapper, I want mapping tutorials so that I can begin contributing to a mapping project.**
+
+I start on the HOT homepage and skim for something related to mapping.  
+I see a link that says “Learn to Map”, which is what I’d like to do, so I click the link.  
+[where does the link go? an internal page? directly to learnosm.org? would a shift to a new website be too jarring and disorienting?]  
+
+
+
+New volunteer
+
+* Obvious links to learning to map (LearnOSM,  HOT Training http://courses.hotosm.org/ ?)
+* Link on home, present in top level navigation?
+* Next step visible from end of tutorial (tasking manager? "Start mapping")
+* HOT home page > "Learn to Map" link on home? > [directly to LearnOSM or HOT training? do we want to have them leave the HOT site so suddenly? but do we want an intermediate page, or is that slowing down the process? can a Learn to Map page on the HOT site be more useful than just a gateway to other tools?] > simple access to Tasking Manager at end of tutorial
+
+
+Journalist
+
 * Location on site for current projects
 * General overview description of HOT projects
 * Each project has description
@@ -37,14 +48,12 @@ I would like to include images and/or graphics with my article, so I look for a 
 * Each project has contact listed for more info
 * HOT home page > "Projects" navigation link > read an overview of HOT projects > click specific project > 
 
-**As a new volunteer/first-time mapper, I want mapping tutorials so that I can begin contributing to a mapping project.**
 
-I start on the HOT homepage and skim for something related to mapping.  
-I see a link that says “Learn to Map”, which is what I’d like to do, so I click the link.  
-[where does the link go? an internal page? directly to learnosm.org? would a shift to a new website be too jarring and disorienting?]  
+Curious
 
-* Obvious links to learning to map (LearnOSM,  HOT Training http://courses.hotosm.org/ ?)
-* Link on home, present in top level navigation?
-* Next step visible from end of tutorial (tasking manager? "Start mapping")
-* HOT home page > "Learn to Map" link on home? > [directly to LearnOSM or HOT training? do we want to have them leave the HOT site so suddenly? but do we want an intermediate page, or is that slowing down the process? can a Learn to Map page on the HOT site be more useful than just a gateway to other tools?] > simple access to Tasking Manager at end of tutorial
-
+* Brief description of HOT written in layman’s terms
+* Immediately obvious location (home, about)
+* Description includes positive outcomes from HOT work
+* Description followed by simple next step, example: link with text “Learn to map”
+* HOT home page > read 1-2 sentence description > click "Learn to Map"
+* HOT home page > skim page > click "About" navigation item > [what do we want people to encounter first here? current structure of descriptions with links? 3-4 sentence descriptive paragraph? infographic of HOT impact or activities? video of testimonial or video of HOT overview?]
