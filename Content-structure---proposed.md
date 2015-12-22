@@ -69,5 +69,10 @@
      - reasons to donate/where the funds go
      - multiple donation options (one time donation, continuous support)
 
+
+* **Footer**
+     - links to HOT social media accounts (Facebook, Twitter)
+     - logos/icons of endorsements, with links to endorsements' sites
+
 [In general, I (Moriah) think the website would benefit from more obvious calls to action to direct users through the site.
 https://en.wikipedia.org/wiki/Call_to_action_(marketing)]
