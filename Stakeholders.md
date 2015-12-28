@@ -43,7 +43,6 @@ Why do they come to the website:
 ### Voting Members
 * ... Knowing about HOT activities (projects, iniciatives)
 * ... the structure (leadership, members, staff, volunteers) of the organization.
-* ... the structure (leadership, members, staff, volunteers) of the organization.
 * ... how do I get involved?
       * Working groups
       * Membership
@@ -51,7 +50,7 @@ Why do they come to the website:
 * ... recognition of contributions
 
 ### (Possible) donors
-* ... why should I dondate.
+* ... why should I donate.
 * ... what are donations used for.
 * ... how to donate money.
 * ... your finances.
@@ -59,5 +58,6 @@ Why do they come to the website:
 ### (Possible) partners
 * ... how to get map data for my project.
 * ... how my organization can work with HOT.
-* ... how HOT can help my organization create map data.
+      * how HOT can help my organization create map data (remote and field mapping).
+      * how HOT can help train a group to map.
 * ... where is HOT based (legally), located (offices) and active (projects)
