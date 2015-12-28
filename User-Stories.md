@@ -25,7 +25,7 @@ I would like to include images and/or graphics with my article, so I look for a 
 I start on the HOT homepage and skim for something related to mapping.  
 I see a link that says “Learn to Map”, which is what I’d like to do, so I click the link.  
 I land on a page with a list of steps and videos, starting with “Create an account on OpenStreetMap”  
-https://www.openstreetmap.org/login
+https://www.openstreetmap.org/login  
 After creating an account I return to the HOT Learn to Map page.  
 From the HOT Learn to Map page, I go to the next step, which is a video showing how to map. I watch the video and practice mapping.  
 I watch the next video about the Tasking Manager.  
