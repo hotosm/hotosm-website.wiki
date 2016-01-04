@@ -42,9 +42,10 @@
        - Complete
      * **Technical Projects**
        - Ongoing
-     * **Partnerships**
-       - Ongoing
-       - Complete
+* **Partnerships**
+       * **Partners**
+       * **Collaborations**
+       * **Projects**
 * **Get Involved**
      - Mailing list
      - Disaster mapping
