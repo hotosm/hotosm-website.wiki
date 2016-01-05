@@ -33,7 +33,7 @@
 * **Updates**
      - Blogs
 * **Projects**
-     - Ongoing Projects (disaster mapping, community development, technical projects, partnerships)
+     - Ongoing Projects (disaster mapping, community development, technical projects)
      * **Disaster Mapping**
        - Ongoing
        - Complete
