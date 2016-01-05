@@ -45,7 +45,6 @@
 * **Partnerships**
        * **Partners**
        * **Collaborations**
-       * **Projects**
 * **Get Involved**
      - Mailing list
      - Disaster mapping
