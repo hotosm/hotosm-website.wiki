@@ -16,6 +16,7 @@
      - Partnerships
      - Technical Projects
      - Community Development
+     * **FAQ**
      * **HOT Capacities**
        * Open Data for Humanitarian and Development Use
        * Crisis Response
