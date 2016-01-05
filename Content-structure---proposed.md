@@ -45,6 +45,11 @@
 * **Partnerships**
        * **Partners**
        * **Collaborations**
+         - MapGive
+         - Outreachy
+         - OpenMapKit
+         - Missing Maps
+         - Field Papers
 * **Get Involved**
      - Mailing list
      - Disaster mapping
