@@ -23,34 +23,36 @@
        * Preventative Data Collection
        * Capacity Building and Community Strengthening
      * **The Organization**
-       * Voting Members
-       * Board
-       * Team *(not available, yet)*
+       * **Voting Members**
+       * **Board**
+       * **Team** *(not available, yet)*
          * Staff
          * Contractors & Interns
          * Volunteer Leads
-       * Finances
-       * Incorporation
-* **Updates**
+       * **Finances**
+       * **Incorporation**
+* **News**
      - Blogs
-* **Projects**
-     - Ongoing Projects (disaster mapping, community development, technical projects)
-     * **Disaster Mapping**
-       - Ongoing
-       - Complete
-     * **Community Development**
-       - Ongoing
-       - Complete
-     * **Technical Projects**
-       - Ongoing
-* **Partnerships**
-       * **Partners**
-       * **Collaborations**
-         - MapGive
-         - Outreachy
-         - OpenMapKit
-         - Missing Maps
-         - Field Papers
+* **Our work**
+     * **Showcases**
+     * **Projects**
+          - Ongoing Projects (disaster mapping, community development, technical projects)
+          * **Disaster Mapping**
+            - Ongoing
+            - Complete
+          * **Community Development**
+            - Ongoing
+            - Complete
+          * **Technical Projects**
+            - Ongoing
+     * **Partnerships**
+          * **Partners**
+          * **Collaborations**
+               - MapGive
+               - Outreachy
+              - OpenMapKit
+              - Missing Maps
+              - Field Papers
 * **Get Involved**
      - Mailing list
      - Disaster mapping
