@@ -13,6 +13,7 @@
          * Volunteer Leads
        * **Finances (C)**
        * **Incorporation (C)**
+       * **By-laws (C)**
 * **News (A)**
      - individual blog pages
 * **Our work (A)**
