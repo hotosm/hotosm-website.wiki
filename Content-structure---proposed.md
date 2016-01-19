@@ -58,7 +58,7 @@
      - Disaster mapping
      - Working groups
      - Jobs
-     * **Disaster mapping**
+     * **Disaster mapping (Learn to Map?)**
        - New to OSM
        - New to HOT
        - Ongoing initiatives (mapping projects)
