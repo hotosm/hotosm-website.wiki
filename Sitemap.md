@@ -1,35 +1,35 @@
 ## Proposed structure
-* **Home**
+* **Home (A)**
 
-* **About**
-     * **FAQ**
-     * **HOT Capacities**
-     * **The Organization**
-       * **Voting Members**
-       * **Board**
-       * **Team** *(not available, yet)*
+* **About (A)**
+     * **FAQ (B)**
+     * **HOT Capacities (B)**
+     * **The Organization (B)**
+       * **Voting Members (C)**
+       * **Board (C)**
+       * **Team (C)** *(not available, yet)*
          * Staff
          * Contractors & Interns
          * Volunteer Leads
-       * **Finances**
-       * **Incorporation**
-* **News**
+       * **Finances (C)**
+       * **Incorporation (C)**
+* **News (A)**
      - individual blog pages
-* **Our work**
-     * **Showcases**
-     * **Projects**
-          * **Disaster Mapping**
+* **Our work (A)**
+     * **Showcases (B)**
+     * **Projects (B)**
+          * **Disaster Mapping (C)**
               - individual project pages
-          * **Community Development**
+          * **Community Development (C)**
               - individual project pages
-          * **Technical Projects**
+          * **Technical Projects (C)**
               - individual project pages
-     * **Partnerships**
+     * **Partnerships (B)**
           * **Partners**
           * **Collaborations**
-* **Get Involved**
-     * **Disaster mapping (Learn to Map?)**
-     * **Working groups**
+* **Get Involved (A)**
+     * **Disaster mapping (Learn to Map?) (B)**
+     * **Working groups (B)**
          - individual working group pages
-     * **Jobs** 
-* **Donate**
+     * **Jobs (B)** 
+* **Donate (A)**
