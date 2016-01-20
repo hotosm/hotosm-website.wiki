@@ -1,4 +1,4 @@
-## Proposed structure
+## Sitemap
 * **Home (A)**
 
 * **About (A)**
