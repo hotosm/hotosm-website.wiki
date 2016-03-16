@@ -2,7 +2,7 @@
 * **Home (A)**
 
 * **About (A)**
-     * **FAQ (B)**
+     * **FAQ (B)** *(doesn't exist)*
      * **HOT Capacities (B)**
      * **The Organization (B)**
        * **Voting Members (C)**
@@ -17,7 +17,7 @@
 * **News (A)**
      - individual blog pages
 * **Our work (A)**
-     * **Showcases (B)**
+     * **Showcases (B)** *(doesn't exist)*
      * **Projects (B)**
           * **Disaster Mapping (C)**
               - individual project pages
@@ -26,11 +26,9 @@
           * **Technical Projects (C)**
               - individual project pages
      * **Partnerships (B)**
-          * **Partners**
-          * **Collaborations**
 * **Get Involved (A)**
-     * **Disaster mapping (Learn to Map?) (B)**
-     * **Working groups (B)**
+     * **Help Us Map (B)**
+     * **Working Groups (B)**
          - individual working group pages
      * **Jobs (B)** 
 * **Donate (A)**
