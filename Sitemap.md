@@ -3,7 +3,6 @@
 
 * **About (A)**
      * **FAQ (B)** *(doesn't exist)*
-     * **HOT Capacities (B)**
      * **The Organization (B)**
        * **Voting Members (C)**
        * **Board (C)**
@@ -25,7 +24,7 @@
               - individual project pages
           * **Technical Projects (C)**
               - individual project pages
-     * **Partnerships (B)**
+     * **Partners (B)**
 * **Get Involved (A)**
      * **Help Us Map (B)**
      * **Working Groups (B)**
