@@ -15,16 +15,14 @@
        * **By-laws (C)**
 * **News (A)**
      - individual blog pages
-* **Our work (A)**
-     * **Showcases (B)** *(doesn't exist)*
-     * **Projects (B)**
-          * **Disaster Mapping (C)**
-              - individual project pages
-          * **Community Development (C)**
-              - individual project pages
-          * **Technical Projects (C)**
-              - individual project pages
-     * **Partners (B)**
+* **Current Projects(A)**
+     * **Disaster Mapping (B)**
+          - individual project pages
+      * **Community Development (B)**
+          - individual project pages
+      * **Technical Projects (B)**
+          - individual project pages
+* **Partners (A)**
 * **Get Involved (A)**
      * **Help Us Map (B)**
      * **Working Groups (B)**
