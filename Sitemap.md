@@ -18,9 +18,9 @@
 * **Current Projects(A)**
      * **Disaster Mapping (B)**
           - individual project pages
-      * **Community Development (B)**
+     * **Community Development (B)**
           - individual project pages
-      * **Technical Projects (B)**
+     * **Technical Projects (B)**
           - individual project pages
 * **Partners (A)**
 * **Get Involved (A)**
