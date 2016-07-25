@@ -18,16 +18,21 @@
      - Latest News (Blog posts)
      - Twitter Feed
 * **Get Involved**
-     * **Disaster Mapping**
-         -
-     - Working Groups
-     - Donate
+     - _Disaster Mapping_
+     - _Working Groups_
+     - _Donate_
      - Mailing Lists
-     - Jobs
+     - _Jobs_
 * **Projects**
-     - Disaster Mapping
+     * **Disaster Mapping**
+         - Ongoing Projects
+         - Completed Projects
      * **Community Development**
+         - Ongoing Projects
+         - Completed Projects
      * **Technical Projects**
+         - Ongoing Projects
+         - Completed Projects
 * **News**
      - Posts
      - RSS Feed
