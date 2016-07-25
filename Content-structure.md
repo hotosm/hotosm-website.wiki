@@ -18,11 +18,18 @@
      - Latest News (Blog posts)
      - Twitter Feed
 * **Get Involved**
-     - _Disaster Mapping_
+     - **Disaster Mapping**
+          - Help us map
+          - Learn to map
+          - Additional Resources
+          - _Tasking Manager_
      - _Working Groups_
      - _Donate_
      - Mailing Lists
      - _Jobs_
+* **Jobs**
+     - Job Posts
+     - Short-term/Volunteer Roster Application
 * **Projects**
      * **Disaster Mapping**
          - Ongoing Projects
