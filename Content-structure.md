@@ -27,6 +27,23 @@
      - _Donate_
      - Mailing Lists
      - _Jobs_
+* **Working Groups**
+     - **Activation**
+          - Members and Description
+     - **Communications**
+          - Members and Description
+     - **Community**
+          - Members and Description
+     - **Fundraising**
+          - Members and Description
+     - **Governance**
+          - Members and Description
+     - **Security**
+          - Members and Description
+     - **Technical**
+          - Members and Description
+     - **Training**
+          - Members and Description
 * **Jobs**
      - Job Posts
      - Short-term/Volunteer Roster Application
