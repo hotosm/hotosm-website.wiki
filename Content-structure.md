@@ -133,4 +133,4 @@
      - Email
      - Offices
 * **Showcases**
-- (note: currently not linked/navigable)
+     - (note: currently not linked/navigable)
