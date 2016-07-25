@@ -14,7 +14,7 @@
      - Login
 * **Home**
      - Featured projects (switches on reload)
-     - Get Involved (Start Mapping, Working Groups, Donate)
+     - Get Involved (_Start Mapping_, _Working Groups_, _Donate_)
      - Latest News (Blog posts)
      - Twitter Feed
 * **Get Involved**
@@ -50,7 +50,7 @@
      * **Bylaws**
           - Bylaws and Amendments
 * **Voting Members**
-     - Code of Conduct/Membership Code
+     - _Code of Conduct/Membership Code_
      - Pics and List
 * **Board**
      - Pics and Profile Info
