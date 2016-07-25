@@ -1,7 +1,17 @@
 ## Current structure
+* **Header**
+     - Logo w/ Name
+     - Facebook, Twitter and YouTube links
+     - Navigation bar
+* **Footer**
+     - Contacts (Newsletter, Mailing list, Info@) and GuideStar
+     - 501c3 and Offices note
+     - Login
 * **Home**
-     - Featured project
-     - Recent updates (blogs)
+     - Featured projects (switches on reload)
+     - Get Involved (Start Mapping, Working Groups, Donate)
+     - Latest News (Blog posts)
+     - Twitter Feed
 * **About**
      - Collaborative Maps for Humanitarian Aid
      - Partnerships
