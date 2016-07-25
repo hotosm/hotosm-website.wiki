@@ -73,6 +73,46 @@
           - Articles of Incorporation and Amendments
      - **Bylaws**
           - Bylaws and Amendments
+* **Partnerships**
+     - **American Red Cross**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **Bill and Melinda Gates Foundation**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **Australian Government**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **DHN**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **GFDRR**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **Hewlett Foundation**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **HIF**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **Knight Foundation**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **Map Give**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **Missing Maps**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **Peace Corps**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **World Bank**
+          - Logo, Website and partnership description
+          - Project Collaborations
+     - **Youth Mappers**
+          - Logo, Website and partnership description
+          - Project Collaborations
 * **Voting Members**
      - _Code of Conduct/Membership Code_
      - Pics and List
