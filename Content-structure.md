@@ -12,59 +12,43 @@
      - Get Involved (Start Mapping, Working Groups, Donate)
      - Latest News (Blog posts)
      - Twitter Feed
-* **About**
-     - Collaborative Maps for Humanitarian Aid
-     - Partnerships
+* **Get Involved**
+     * **Disaster Mapping**
+         -
+     - Working Groups
+     - Donate
+     - Mailing Lists
+     - Jobs
+* **Projects**
+     - Disaster Mapping
+     * **Community Development**
+     * **Technical Projects**
+* **News**
+     - Posts
+     - RSS Feed
+* **About** 
+     - Disaster Mapping
+     - Community
      - Technical Projects
-     - Community Development
+     - Partnerships
      * **Voting Members**
      * **Board**
-     * **Team** *(not available, yet)*
-       * Staff
-       * Contractors & Interns
-       * Volunteer Leads
-     * **The Organization**
-       * HOT Capacities
-         * Open Data for Humanitarian and Development Use
-         * Crisis Response
-         * Preventative Data Collection
-         * Capacity Building and Community Strengthening
-       * By-laws
-       * Finances
-       * Incorporation
-* **Updates**
-     - Blogs
-* **Projects**
-     - Ongoing Projects (disaster mapping, community development, technical projects, partnerships)
-     * **Disaster Mapping**
-       - Ongoing
-       - Complete
-     * **Community Development**
-       - Ongoing
-       - Complete
-     * **Technical Projects**
-       - Ongoing
-     * **Partnerships**
-       - Ongoing
-       - Complete
-* **Get Involved**
-     - Mailing list
-     - Disaster mapping
-     - Working groups
-     - Jobs
-     * **Disaster mapping**
-       - New to OSM
-       - New to HOT
-       - Ongoing initiatives (mapping projects)
-     * **Working groups**
-       - Activation
-       - Communications
-       - Community
-       - Fundraising
-       - Governance
-       - Security
-       - Technical
-       - Training
-     * **Jobs** 
+     * **Team**
+          - ED
+          - Volunteer Leads
+          - Staff
+          - Internships
+     * **Finances**
+          - 990's
+     * **Incorporation**
+          - Articles of Incorporation and Amendments
+     * **Bylaws**
+          - Bylaws and Amendments
+* **Voting Members**
+     - Code of Conduct/Membership Code
+     - Pics and List
+* **Board**
+     - Pics and Profile Info
+
 * **Donate**
-     - #mapthedifference campaign
+* **Contact**
