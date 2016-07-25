@@ -31,13 +31,13 @@
      - Job Posts
      - Short-term/Volunteer Roster Application
 * **Projects**
-     * **Disaster Mapping**
+     - **Disaster Mapping**
          - Ongoing Projects
          - Completed Projects
-     * **Community Development**
+     - **Community Development**
          - Ongoing Projects
          - Completed Projects
-     * **Technical Projects**
+     - **Technical Projects**
          - Ongoing Projects
          - Completed Projects
 * **News**
@@ -48,24 +48,25 @@
      - Community
      - Technical Projects
      - Partnerships
-     * **Voting Members**
-     * **Board**
-     * **Team**
-          - ED
-          - Volunteer Leads
-          - Staff
-          - Internships
-     * **Finances**
-          - 990's
-     * **Incorporation**
+     - _Voting Members_
+     - _Board_
+     - _Team/Staff_
+     - _Finances_ 
+     - **Incorporation**
           - Articles of Incorporation and Amendments
-     * **Bylaws**
+     - **Bylaws**
           - Bylaws and Amendments
 * **Voting Members**
      - _Code of Conduct/Membership Code_
      - Pics and List
 * **Board**
      - Pics and Profile Info
-
+* **Team/Staff**
+     - ED
+     - Volunteer Leads
+     - Staff
+     - Internships
+* **Finances**
+     - 990's
 * **Donate**
 * **Contact**
