@@ -126,4 +126,11 @@
 * **Finances**
      - 990's
 * **Donate**
+     - Support HOT
+     - Donate button/options
+     - #Mapthedifference Video
 * **Contact**
+     - Email
+     - Offices
+* **Showcases**
+- (note: currently not linked/navigable)
