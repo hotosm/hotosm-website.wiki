@@ -1,3 +1,8 @@
+## Definitions
+* **Page Name**
+_Page Link_
+- Content
+
 ## Current structure
 * **Header**
      - Logo w/ Name
