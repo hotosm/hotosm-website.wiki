@@ -14,6 +14,12 @@ Image Quality:
 
 Recommended width: 1600px or 1440px
 
+All images are centered on the page. If you have an image that isn't perfectly framed or needs to be aligned in a different way, you can use the metadata flag, `Is image top aligned`: 
+
+![](https://monosnap.com/image/cw8nBXa90aoP83z6C7XWVOmsuLBo85.png)
+
+Select the check mark, to set it to `true`. 
+
 ## Profile pages
 
 Recommended max width: 800px
