@@ -6,7 +6,7 @@ The Communications Working Group will work on a workflow that is streamlined and
 
 ## Logging in: 
 
-Go to https://manage.siteleaf.com. Sign up via email or if you already have a Github account, use your Github account. Log in using your hotosm.org email. If you don't have your hotosm.org email connected to your Github account, make sure you have it added in your [Settings/Emails in your account profile](https://github.com/settings/emails). 
+Go to https://manage.siteleaf.com. If you haven't registered or logged into Siteleaf before, [follow these instructions first](https://github.com/hotosm/hotosm-website/wiki/Editing-via-Siteleaf:-Registering-and-or-linking-your-Github).
 
 Once logged in, you’ll see a view like this: 
 
