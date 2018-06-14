@@ -6,7 +6,7 @@ The Communications Working Group will work on a workflow that is streamlined and
 
 ## Logging in: 
 
-Go to https://manage.siteleaf.com. If you haven't registered or logged into Siteleaf before, [follow these instructions first](https://github.com/hotosm/hotosm-website/wiki/Editing-via-Siteleaf:-Registering-and-or-linking-your-Github).
+Go to https://manage.siteleaf.com. If you haven't registered or logged into Siteleaf before, [follow these instructions first](https://github.com/hotosm/hotosm-website/wiki/Registering-with-Siteleaf).
 
 Once logged in, you’ll see a view like this: 
 
