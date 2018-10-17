@@ -16,8 +16,8 @@
 
 ## Logo
 
-![](www.hotosm.org/images/hot-logo.svg)  
-[download svg](www.hotosm.org/images/hot-logo.svg)
+![](https://www.hotosm.org/images/hot-logo.svg)  
+[download svg](https://www.hotosm.org/images/hot-logo.svg)
 
 ![](https://api.monosnap.com/rpc/file/download?id=bz6in1M8zwLBVG6kyMIdzoJULMHq5F)
 [download png](https://monosnap.com/file/bz6in1M8zwLBVG6kyMIdzoJULMHq5F)
