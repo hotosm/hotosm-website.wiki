@@ -1,5 +1,5 @@
 Nav component styles for HOT applications and tools. Created by Brendan Gatens. 
 
-See [demo site](https://brendangatens.github.io/hot-tools-nav/).
+![](https://monosnap.com/image/IaJe1c17ROd47qeeKXdjdl9e98CR2I.png)
 
-![](https://monosnap.com/image/yKAiepe3WBDu5XPBeCVwqItZHPnnFl.png)
+See [demo site](https://brendangatens.github.io/hot-tools-nav/).
