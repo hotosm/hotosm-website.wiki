@@ -14,6 +14,7 @@ Writers have access to only create and edit content in Draft mode. Writers can u
 
 ### Note on styling
 Use Markdown italics `_` to get text directly following an image to be styled as a caption.
+
 `![hyperlocal-blog-image4.jpg](/uploads/hyperlocal-blog-image4.jpg)
 _Nurses at Amana Hospital receive map literacy training and insight into how maps can be used to track patients and isolate disease outbreaks more quickly._`
 
