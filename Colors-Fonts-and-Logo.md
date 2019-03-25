@@ -6,6 +6,7 @@
 ## Colors in use
 
 * red: #D73F3F <img src="https://www.colorhexa.com/d73f3f.png" height="15px" width="15px">
+* red-dark: #6C2020 <img src="https://www.colorhexa.com/6c2020.png" height="15px" width="15px">
 * red-light: #FFEDED <img src="https://www.colorhexa.com/FFEDED.png" height="15px" width="15px">
 * orange: #FAA71E <img src="https://www.colorhexa.com/FAA71E.png" height="15px" width="15px">
 * tan: #F0EFEF <img src="https://www.colorhexa.com/F0EFEF.png" height="15px" width="15px">
