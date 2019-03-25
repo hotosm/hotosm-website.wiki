@@ -14,6 +14,7 @@
 * blue-grey: #68707F <img src="https://www.colorhexa.com/68707F.png" height="15px" width="15px">
 * blue-light: #929DB3 <img src="https://www.colorhexa.com/929DB3.png" height="15px" width="15px">
 * grey-light: #E1E0E0 <img src="https://www.colorhexa.com/E1E0E0.png" height="15px" width="15px">
+* green: #53AE62 <img src="https://www.colorhexa.com/53ae62.png" height="15px" width="15px">
 
 ## Logo
 
